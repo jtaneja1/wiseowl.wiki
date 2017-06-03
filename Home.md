@@ -14,6 +14,12 @@ The application logic will be written in Java using SpringMVC framework, which w
 ## Project implementation methodology:
 Lean and Agile software development methodology will be used to implement the project. The application will be implemented in three Iterations, with each iteration delivering a subset of the overall application. Each subset will consist of specific user stories 
 
+## Project tools:
+The following tools will be used by the development team to develop the application:
+* Git version control
+* Eclipse IDE (Neon) can be downloaded here: https://eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/neon3
+* MySQL workbench
+
 ## Technical Design/Architecture:
 
 
