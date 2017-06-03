@@ -24,10 +24,27 @@ The following tools will be used by the development team to develop the applicat
 
 
 ## Backlog User stories:
+The following User stories will be needed to have a minimum viable product and will be delivered in three iterations:
+  
 1. User Login: As a user, I should be able to login using my credentials. I should be able to use all the features of the application after logging in.
 2. User Registration: As a user, I should be able to register and sign up with the web application. After signing up, I should be able to use the credentials and login.
-3. Adding a Book review: As a user, I should be able to add a book review for any book which I have read, and add details like title, author, review comments and rating for the book.
+3. Adding a Book/review: As a user, I should be able to add a book review for any book which I have read, and add details like title, author, review comments and rating for the book.
 4. Viewing all reviewed books: As a user, I should be able to view all my books which I have reviewed till date. I should also be able to sort the books by rating/date read/title/author
-5. Adding book to read later: As a user, I should be able to add a book to the list of books to be read later, and add details like title and author.
+5. Adding a book to read later: As a user, I should be able to add a book to the list of books to be read later, and add details like title and author.
 6. Viewing all books to be read later: I should be able to view all the books which are in my For later list. I should be able to sort all the books by date added/title/author
 7. Change profile/password: As a user, I should be able to change my profile details like name, address, email and password.
+
+#### Iteration 1 Goals:
+In addition to setting up the database with test data, and setting up the development/deployment environments, User story 'User Login' will be completed at the end of Iteration 1, including complete database integration. 
+
+#### Iteration 2 Goals:
+The following user stories will be completed at the end of Iteration 2:
+* User Registration
+* Adding a Book/review
+* Viewing all reviewed books
+
+#### Iteration 3 Goals:
+The following user stories will be completed at the end of Iteration 3:
+* Adding a book to read later
+* Viewing all books to be read later
+* Change profile/password
