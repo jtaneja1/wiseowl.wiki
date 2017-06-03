@@ -13,3 +13,8 @@ The application logic will be written in Java using SpringMVC framework, which w
 
 ## Project implementation methodology:
 Lean and Agile software development methodology will be used to implement the project. The application will be implemented in three Iterations, with each iteration delivering a subset of the overall application. Each subset will consist of specific user stories 
+
+## Technical Design/Architecture:
+
+
+## Backlog User stories:
