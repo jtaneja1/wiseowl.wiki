@@ -40,12 +40,13 @@ In addition to setting up the database with test data, and setting up the develo
 
 #### Iteration 2 Goals:
 The following user stories will be completed at the end of Iteration 2:
-* User Registration
 * Adding a Book/review
+* Updating a book review
 * Viewing all reviewed books
 
 #### Iteration 3 Goals:
 The following user stories will be completed at the end of Iteration 3:
+* User Registration
+* Updating profile/password
 * Adding a book to read later
 * Viewing all books to be read later
-* Change profile/password
