@@ -26,7 +26,7 @@ The following tools will be used by the development team to develop the applicat
 * MySQL workbench
 
 ## Technical Design/Architecture:
-
+[Architecture Document](https://docs.google.com/document/d/1zcIZoNrrTcT9PWFUrly02RyD33eYkknyL0DzAU-S0zw/pub)
 
 ## Backlog User stories:
 The following User stories will be needed to have a minimum viable product and will be delivered in three iterations:
