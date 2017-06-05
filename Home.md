@@ -10,6 +10,11 @@ The WiseOwl BookLog application will be a web based application, hosted on the A
 The application logic will be written in Java using SpringMVC framework, which will integrate with the backend database server using an ORM framework like Hibernate. The database used will be an open source RDBMS like MySQL. The application logic will be exposed via RESTful webservices, which can then be used by any front end view technology like a mobile app or an HTML based web application. Since the scope of this project is limited, for the current version of the application the front end will be developed in HTML and CSS.The application will make use of build tools like Maven and Spring Boot, and will be deployed on Amazon(AWS) EC2 servers.
 
 ## Elevator Pitch:
+"We often don't think of books when it comes to information technology but they remain a vital tool for learning and pleasure. Almost every university requires the use of books for learning purposes, and virtually every topic is enriched by writing on the subject.
+
+The WiseOwl application seeks to enhance the experience and integrate one of the oldest pieces of information technology with some of the newest. Efficient note taking can be performed using the application and allow students and researchers to efficiently document notes and self review works for later review. The information can be accessed from a variety of platforms from the cloud.
+
+How often have you learned something reading and then had to constantly refer back to the material? This application will allow you to quickly refer to your notes and get back to the meat of the book you read. How much time have you spent looking back at material you've already reviewed? How many times have you lamented lost notes from prior readings?"
 
 ## Project implementation methodology:
 Lean and Agile software development methodology will be used to implement the project. The application will be implemented in three Iterations, with each iteration delivering a subset of the overall application. Each subset will consist of specific user stories 
