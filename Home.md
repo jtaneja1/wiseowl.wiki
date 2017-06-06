@@ -1,4 +1,4 @@
-Welcome to the wiseowl wiki!
+Welcome to the wiseOwl wiki!
 
 ## Vision Statement:
 Develop a BookLog application which can be used by anybody to record and log details about books read by them, including personal notes and review comments.
@@ -29,19 +29,35 @@ The following tools will be used by the development team to develop the applicat
 [Architecture Document](https://docs.google.com/document/d/1zcIZoNrrTcT9PWFUrly02RyD33eYkknyL0DzAU-S0zw/pub)
 
 ## Git team best practices:
+The VCS being used for the WiseOwl application is the Git VCS. This section lists the best practices which will be followed by the development team to ensure that there are no code conflicts in the master branch and that all check-ins result in a deployable build.
 
+#### Introduction:
+Git is a distributed VCS, where every developer has their own copy of the entire project. There is one public repo hosted on GitHub and a private repo setup locally on the developer's machine. Each developer has an entirely isolated development environment and merge code from their private repo to the public repo at their own convenience. 
+
+#### Best practices:
+1. Commit often, but do not commit half-done work:
+Committing often keeps commits small and reduces the likelihood of merge conflicts. Having few large commits and sharing them rarely, in contrast, makes solving conflicts more difficult. Also, never commit a half-done feature which leaves the application in an unstable state and not deployable. 
+
+1. Test before you commit:
+Before committing a feature, test it thoroughly to make sure it really is completed and has no side effects. 
+
+1. Write good commit messages:
+Explain in about 40-50 words what functionality change the commit addresses. 
+
+1. Pull before you push:
+This is the most important point about Git workflow in a team environment. Before you start working on a new feature, make sure that you pull in the latest code from the master repo. Once you are done building, testing, and committing a feature locally in your private repo, pull in the changes from the master repo into your private repo. This will bring in all changes committed and pushed by other developers to the master repo since you last synced. If there are any conflicts at this point, resolve them locally. Once all conflicts have been resolved, push your changes from your private repo to the master repo for others to consume. 
 
 ## Backlog User stories:
-The following User stories will be needed to have a minimum viable product and will be delivered in three iterations:
+The following user stories will be needed to have a minimum viable product and will be delivered in three iterations:
   
 1. User Login: As a user, I should be able to login using my credentials. I should be able to use all the features of the application after logging in.
-2. User Registration: As a user, I should be able to register and sign up with the web application. After signing up, I should be able to use the credentials and login.
-3. Adding a Book/review: As a user, I should be able to add a book review for any book which I have read, and add details like title, author, review comments and rating for the book.
-4. Updating a Book review: As a user, I should be able to update a book review for the books that I have read and reviewed. Details like title, author, review comments and ratings can be updated.
-5. Viewing all reviewed books: As a user, I should be able to view all my books which I have reviewed till date. I should also be able to sort the books by rating/date read/title/author
-6. Adding a book to read later: As a user, I should be able to add a book to the list of books to be read later, and add details like title and author.
-7. Viewing all books to be read later: I should be able to view all the books which are in my For later list. I should be able to sort all the books by date added/title/author
-8. Change profile/password: As a user, I should be able to change my profile details like name, address, email and password.
+1. User Registration: As a user, I should be able to register and sign up with the web application. After signing up, I should be able to use the credentials and login.
+1. Adding a Book/review: As a user, I should be able to add a book review for any book which I have read, and add details like title, author, review comments and rating for the book.
+1. Updating a Book review: As a user, I should be able to update a book review for the books that I have read and reviewed. Details like title, author, review comments and ratings can be updated.
+1. Viewing all reviewed books: As a user, I should be able to view all my books which I have reviewed till date. I should also be able to sort the books by rating/date read/title/author
+1. Adding a book to read later: As a user, I should be able to add a book to the list of books to be read later, and add details like title and author.
+1. Viewing all books to be read later: I should be able to view all the books which are in my For later list. I should be able to sort all the books by date added/title/author
+1. Change profile/password: As a user, I should be able to change my profile details like name, address, email and password.
 
 #### Iteration 1 Goals:
 In addition to setting up the database with test data, and setting up the development/deployment environments, User story 'User Login' will be completed at the end of Iteration 1, including complete database integration. 
