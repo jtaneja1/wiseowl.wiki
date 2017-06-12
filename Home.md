@@ -47,7 +47,7 @@ click the Environment Variables button.
 
 6. Restart Eclipse.
 
-7.Run the application: Right Click the wiseowl project and select > Run As > 'Java Application' and select the Main class 'Application - com.edu.westga.cs6920'. You will see errors related to the MySQL server, as we still have not setup the MySQL database, ignore them for now. The embedded tomcat server will start up, and the last line in the console logs will be "Started Application in xxxx seconds"
+7. Run the application: Right Click the wiseowl project and select > Run As > 'Java Application' and select the Main class 'Application - com.edu.westga.cs6920'. You will see errors related to the MySQL server, as we still have not setup the MySQL database, ignore them for now. The embedded tomcat server will start up, and the last line in the console logs will be "Started Application in xxxx seconds"
 
 8. Access the test page in your browser, to verify tomcat startup: http://localhost:8080/webapp/html/helloworld.html. 
 
