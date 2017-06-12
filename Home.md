@@ -32,14 +32,10 @@ The following tools will be used by the development team to develop the applicat
 
 0. Install Eclipse Neon if you have not already done so.
 
-1. Install JDK 1.8. and set/create the JAVA_HOME environment variable.
+1. Install JDK 1.8. and set/create the JAVA_HOME environment variable. To set JAVA_HOME in a Windows environment go to Control Panel, select System, go to Advanced System Settings and then click the Environment Variables button.
 
- 1a. To set JAVA_HOME in a Windows environment go to Control Panel, select System, go to Advanced System Settings and then click the Environment Variables button.
-
-2. Install Maven v3.1.1 (https://archive.apache.org/dist/maven/binaries/) and set M2_HOME
-
- 2a. To set the M2_HOME Windows environment go to Control Panel, select System, go to Advanced System Settings and then 
- click the Environment Variables button.
+2. Install Maven v3.1.1 (https://archive.apache.org/dist/maven/binaries/) and set M2_HOME. To set the M2_HOME Windows environment go to Control Panel, select System, go to Advanced System Settings and then 
+click the Environment Variables button.
 
 3. Clone the repo located at https://github.com/jtaneja1/wiseowl.git
 
@@ -51,11 +47,7 @@ The following tools will be used by the development team to develop the applicat
 
 6. Restart Eclipse.
 
-7.Run the application:
-  Right Click the wiseowl project and select > Run As > 'Java Application' and select the Main class 'Application - 
-  com.edu.westga.cs6920'. You will see errors related to the MySQL server, as we still have not setup the MySQL database, 
-  ignore them for now. The embedded tomcat server will start up, and the last line in the console logs will be "Started 
-  Application in xxxx seconds"
+7.Run the application: Right Click the wiseowl project and select > Run As > 'Java Application' and select the Main class 'Application - com.edu.westga.cs6920'. You will see errors related to the MySQL server, as we still have not setup the MySQL database, ignore them for now. The embedded tomcat server will start up, and the last line in the console logs will be "Started Application in xxxx seconds"
 
 8. Access the test page in your browser, to verify tomcat startup: http://localhost:8080/webapp/html/helloworld.html. 
 
