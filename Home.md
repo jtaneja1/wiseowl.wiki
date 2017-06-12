@@ -34,31 +34,32 @@ The following tools will be used by the development team to develop the applicat
 
 1. Install JDK 1.8. and set/create the JAVA_HOME environment variable.
 
-1a. To set JAVA_HOME in a Windows environment go to Control Panel, select System, go to Advanced System Settings and then click the Environment Variables button.
+ 1a. To set JAVA_HOME in a Windows environment go to Control Panel, select System, go to Advanced System Settings and then click the Environment Variables button.
 
 2. Install Maven v3.1.1 (https://archive.apache.org/dist/maven/binaries/) and set M2_HOME
 
-2a. To set the M2_HOME Windows environment go to Control Panel, select System, go to Advanced System Settings and then click the Environment Variables button.
+ 2a. To set the M2_HOME Windows environment go to Control Panel, select System, go to Advanced System Settings and then 
+ click the Environment Variables button.
 
 3. Clone the repo located at https://github.com/jtaneja1/wiseowl.git
 
 4. Open the project in Eclipse Neon.
 
 5. Build the project:
- Right Click the wiseowl project and select Run As > 'Maven Install'. Maven builds the project and creates a jar file 
- wiseowl-0.0.1.jar in the 'target' folder.
+  Right Click the wiseowl project and select Run As > 'Maven Install'. Maven builds the project and creates a jar file 
+  wiseowl-0.0.1.jar in the 'target' folder.
 
 6. Restart Eclipse.
 
 7.Run the application:
- Right Click the wiseowl project and select > Run As > 'Java Application' and select the Main class 'Application - 
- com.edu.westga.cs6920'. You will see errors related to the MySQL server, as we still have not setup the MySQL database, 
- ignore them for now. The embedded tomcat server will start up, and the last line in the console logs will be "Started 
- Application in xxxx seconds"
+  Right Click the wiseowl project and select > Run As > 'Java Application' and select the Main class 'Application - 
+  com.edu.westga.cs6920'. You will see errors related to the MySQL server, as we still have not setup the MySQL database, 
+  ignore them for now. The embedded tomcat server will start up, and the last line in the console logs will be "Started 
+  Application in xxxx seconds"
 
 8. Access the test page in your browser, to verify tomcat startup: http://localhost:8080/webapp/html/helloworld.html. 
 
- You should see the message "Spring boot Setup successful!" this will verify the process was successful.
+You should see the message "Spring boot Setup successful!" this will verify the process was successful.
 
 ## Git team best practices:
 The VCS being used for the WiseOwl application is the Git VCS. This section lists the best practices which will be followed by the development team to ensure that there are no code conflicts in the master branch and that all check-ins result in a deployable build.
