@@ -1,0 +1,1 @@
+![ERD diagram for the WiseOwl Database](https://user-images.githubusercontent.com/29156403/27020136-2e7e8faa-4f04-11e7-8125-c37233cbd564.png)
