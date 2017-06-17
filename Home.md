@@ -28,7 +28,7 @@ The following tools will be used by the development team to develop the applicat
 ## Technical Design/Architecture:
 [Architecture Document](https://docs.google.com/document/d/1zcIZoNrrTcT9PWFUrly02RyD33eYkknyL0DzAU-S0zw/pub)
 
-## Getting started
+## Initial Development Environment Setup
 
 0. Install Eclipse Neon if you have not already done so.
 
