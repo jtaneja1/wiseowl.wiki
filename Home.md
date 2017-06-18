@@ -84,18 +84,24 @@ The following user stories will be needed to have a minimum viable product and w
 1. Viewing all books to be read later: I should be able to view all the books which are in my For later list. I should be able to sort all the books by date added/title/author
 1. Change profile/password: As a user, I should be able to change my profile details like name, address, email and password.
 
-#### Iteration 1 Goals:
+#### Application URL & test username/password:
+http://wiseowl.us-east-1.elasticbeanstalk.com/webapp/html/login.html
+dyoder/password123
+
+#### Iteration 1 Goals completed:
 In addition to setting up the database with test data, and setting up the development/deployment environments, User story 'User Login' will be completed at the end of Iteration 1, including complete database integration. 
 
-#### Iteration 2 Goals:
+#### Iteration 2 Goals targeted:
 The following user stories will be completed at the end of Iteration 2:
 * Adding a Book/review
 * Updating a book review
-* Viewing all reviewed books
 
 #### Iteration 3 Goals:
 The following user stories will be completed at the end of Iteration 3:
 * User Registration
 * Updating profile/password
+* Viewing all reviewed books
+
+#### Tentative Goals:
 * Adding a book to read later
 * Viewing all books to be read later
