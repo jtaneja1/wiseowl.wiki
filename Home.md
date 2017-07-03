@@ -105,7 +105,8 @@ The following user stories were completed in Iteration 2:
 The following user stories will be completed at the end of Iteration 3:
 * User Registration/Profile
 * Updating password
-* Updating a book review
+* Updating a book review  
+* Ensuring that the site is responsive so that the UI adapts to the device screen size and renders well.
 
 #### Tentative goals:
 * Adding a book to read later
