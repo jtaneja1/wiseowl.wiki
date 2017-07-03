@@ -88,19 +88,23 @@ The following user stories will be needed to have a minimum viable product and w
 http://wiseowl.us-east-1.elasticbeanstalk.com/webapp/html/login.html  
 dyoder/password123
 
+## Known issues:
+1. Browser cache issue when the cached html and js files are used instead of latest from the server.
+
+
 ## Iteration goals:
 #### Iteration 1 goals completed:
 In addition to setting up the database with test data, and setting up the development/deployment environments, User story 'User Login' will be completed at the end of Iteration 1, including complete database integration. 
 
-#### Iteration 2 goals targeted:
-The following user stories will be completed at the end of Iteration 2:
+#### Iteration 2 goals completed:
+The following user stories were completed in Iteration 2:
 * Adding a Book/review
 * Viewing all reviewed books
 
-#### Iteration 3 goals:
+#### Iteration 3 goals targeted:
 The following user stories will be completed at the end of Iteration 3:
-* User Registration
-* Updating profile/password
+* User Registration/Profile
+* Updating password
 * Updating a book review
 
 #### Tentative goals:
