@@ -72,24 +72,27 @@ Explain in about 40-50 words what functionality change the commit addresses.
 1. Pull before you push:
 This is the most important point about Git workflow in a team environment. Before you start working on a new feature, make sure that you pull in the latest code from the master repo. Once you are done building, testing, and committing a feature locally in your private repo, pull in the changes from the master repo into your private repo. This will bring in all changes committed and pushed by other developers to the master repo since you last synced. If there are any conflicts at this point, resolve them locally. Once all conflicts have been resolved, push your changes from your private repo to the master repo for others to consume. 
 
-## Backlog User stories:
-The following user stories will be needed to have a minimum viable product and will be delivered in three iterations:
+## Backlog User stories (Next set of features):
+The following user stories will be implemented in the future:
   
-1. User Login: As a user, I should be able to login using my credentials. I should be able to use all the features of the application after logging in.
-1. User Registration: As a user, I should be able to register and sign up with the web application. After signing up, I should be able to use the credentials and login.
-1. Adding a Book/review: As a user, I should be able to add a book review for any book which I have read, and add details like title, author, review comments and rating for the book.
-1. Updating a Book review: As a user, I should be able to update a book review for the books that I have read and reviewed. Details like title, author, review comments and ratings can be updated.
-1. Viewing all reviewed books: As a user, I should be able to view all my books which I have reviewed till date. I should also be able to sort the books by rating/date read/title/author
-1. Adding a book to read later: As a user, I should be able to add a book to the list of books to be read later, and add details like title and author.
-1. Viewing all books to be read later: I should be able to view all the books which are in my For later list. I should be able to sort all the books by date added/title/author
-1. Change profile/password: As a user, I should be able to change my profile details like name, address, email and password.
+1. Change password/Forgot password functionality  
+
+2. Ability to generate a user friendly print view (using media queries), and take printout of the book notes  
+
+3. Ability to post the review comment entered by the user, automatically to Amazon, and display amazon ratings, using Amazon web services API    
+
+4. Add the contact us form for user feedback    
+
+5. Capture the book genre and sort by category/genre.  
+
 
 ## Application URL & test username/password:
 http://wiseowl.us-east-1.elasticbeanstalk.com/webapp/html/login.html  
 dyoder/password123
 
 ## Known issues:
-1. Browser cache issue when the cached html and js files are used instead of latest from the server.
+1. Browser cache issue when the cached html and js files are used instead of latest from the server. Workaround is to refresh the page so that the latest js gets loaded.  
+2. The user can enter read date which is before the publish date of the book. User Validation needs to be added for this.
 
 
 ## Iteration goals:
@@ -101,13 +104,12 @@ The following user stories were completed in Iteration 2:
 * Adding a Book/review
 * Viewing all reviewed books
 
-#### Iteration 3 goals targeted:
-The following user stories will be completed at the end of Iteration 3:
-* User Registration/Profile
-* Updating password
+#### Iteration 3 goals completed:
+The following user stories were in Iteration 3:
+* User Registration
+* Updating profile
 * Updating a book review  
-* Ensuring that the site is responsive so that the UI adapts to the device screen size and renders well.
-
-#### Tentative goals:
 * Adding a book to read later
-* Viewing all books to be read later
+* Viewing all books to be read later  
+* Updating a 'for later' book and marking it as completed
+* Ensuring that the site is responsive so that the UI adapts to the device screen size and renders well.
