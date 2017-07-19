@@ -75,15 +75,13 @@ This is the most important point about Git workflow in a team environment. Befor
 ## Backlog User stories (Next set of features):
 The following user stories will be implemented in the future:
   
-1. Change password/Forgot password functionality  
+1. Change password/Forgot password functionality, and the ability to send email to the user regarding forgotten and changed passwords    
 
 2. Ability to generate a user friendly print view (using media queries), and take printout of the book notes  
 
 3. Ability to post the review comment entered by the user, automatically to Amazon, and display amazon ratings, using Amazon web services API    
 
 4. Add the contact us form for user feedback    
-
-5. Capture the book genre and sort by category/genre.  
 
 
 ## Application URL & test username/password:
@@ -105,7 +103,7 @@ The following user stories were completed in Iteration 2:
 * Viewing all reviewed books
 
 #### Iteration 3 goals completed:
-The following user stories were in Iteration 3:
+The following user stories were completed in Iteration 3:
 * User Registration
 * Updating profile
 * Updating a book review  
